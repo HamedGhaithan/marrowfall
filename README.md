@@ -39,14 +39,20 @@ On a phone or tablet the controls appear on the screen, upright or sideways:
 
 ## A climb
 
-Three arenas out of eight, then one of four final chambers. After each boss you choose the next door, and some doors carry a condition that makes the arena harder and pays for it. The arenas you just played are left out of the next climb, and the final boss changes every time.
+Three arenas out of ten, then one of four final chambers. After each boss you choose the next door, and some doors carry a condition that makes the arena harder and pays for it. The arenas you just played are left out of the next climb, and the final boss changes every time.
 
 - **Deflect.** Raise your weapon as a blow or a shot arrives. A late, perfect one stuns, sends shots home and answers with your weapon's element. Attacks marked in violet cannot be deflected.
 - **Two weapons.** Pick up a second one and swap mid-string: every pair of weapons has its own Duet.
 - **Grafts.** Living bone changes a weapon: longer, wider, split shots, a gravity pull, a second element.
 - **The Hand.** The skill tree of this climb, with five fingers to grow. Points come from levels and bosses.
 - **Nine elements** that react with each other, with the water, ice, oil and fire on the ground, and with the hazards of each arena.
-- **Twelve heroes, fourteen weapons, twelve bosses.**
+- **Awakenings.** A weapon at level four wakes up with a new shape, a new name and a trick of its own.
+- **Executions.** A beaten foe glows for a moment. A heavy attack ends it, heals you and hurts everyone near.
+- **Companions.** An egg found on the way hatches into one of six small friends that fights beside you and grows.
+- **Grudges.** The enemy that ends your climb takes a name, gets stronger and waits for you on the next one.
+- **Twelve heroes, fourteen weapons, sixty enemies, fourteen bosses.**
+
+Other ways to play open up under Trials: the **Daily Climb** (the same road for everyone until midnight), **The Procession** (every boss in a row) and the **Endless Tide**. Feats unlock dyes that recolour a hero.
 
 ## Worth knowing
 
