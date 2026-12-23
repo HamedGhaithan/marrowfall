@@ -65,6 +65,8 @@ Other ways to play open up under Trials: the **Daily Climb** (the same road for 
 - Enemies can be knocked off the edge.
 - Elements react with each other: fire on a frozen foe, poison on a burning one, and so on.
 - Some pairs of relics fuse. A card tells you when it would complete a pair.
+- Every card acts out what it does in a small moving scene, says when it works and what you get, and shows your numbers before and after.
+- The reward for a hard fight drops beside you in a beam of light. If it is out of view, an arrow at the edge of the screen points to it.
 
 ## Credits
 
