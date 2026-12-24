@@ -1,10 +1,10 @@
 # Marrowfall
 
-![Marrowfall](cover.jpg)
-
 A 3D top-down action roguelike. A king died in mid-air and hasn't finished falling. He is so large that people live in him. You are a spark from his last heartbeat, climbing his body before he lands.
 
 **To play:** open https://hamedghaithan.github.io/marrowfall/ on a computer, phone or tablet. No account is needed.
+
+**On an iPhone or iPad:** open the link in Safari, tap Share, then Add to Home Screen. From its own icon the game fills the whole screen, and after the first visit it opens without the internet. The title menu shows these steps under “Full screen app”. Settings, Progress can copy your progress from one device to another.
 
 Two ways to play:
 
@@ -30,9 +30,10 @@ Two ways to play:
 | Drink a flask | C | D-pad up |
 | Ledger: orders, map, keepsakes, pages (campaign) | B or I | D-pad down |
 | Step across to the dead side (campaign, once you can) | Z | B, where a bridge is missing |
+| Ride the coffin (campaign) | Hold Space while you walk; Space again jumps | Hold A |
 | Pause | Esc | Start |
 
-On a phone or tablet the controls appear on the screen. The game is always played sideways. Hold the phone upright and it asks you to turn it:
+On a phone or tablet the controls appear on the screen. The game is always played sideways. Turn the phone:
 
 | Action | Touch |
 |---|---|
@@ -48,8 +49,12 @@ On a phone or tablet the controls appear on the screen. The game is always playe
 
 Edda is the last undertaker of Barrow & Daughters. An order arrives for one (1) king, deceased. She jumps after him, with a spade and a spark called Mote, to bury him properly.
 
-- **One connected body to explore:** 24 places and 236 rooms, with lamps to rest at and travel between, locked ways, shortcuts and places you can only reach later.
-- **Dungeons with their own ideas:** light and mirrors, a snow globe you turn over, a book that edits you while you walk, the inside of a whale.
+- **One country, and it is him.** The King lies on his back, and ten lands lie on the King: forest, desert, ice, sea, fire, storm, honey, dream, a town that will not stop its wake, and the crown. They join up. You walk from one into the next, through gates and over bridges, with no loading in between and a real horizon ahead.
+- **Nothing is sealed.** Creatures live in the open: asleep, on patrol, or in camps by the road. Fight them, slip past them or outrun them. Only a boss closes a ring round you.
+- **Leave the road.** There are fifty people nobody buried, twenty seats with a view, ten very large things with names, springs, buried treasure and ten small caves. A painted map fills in as you walk.
+- **Ride your coffin.** Hold dash while you walk, and it carries you over the hills at twice the speed.
+- **Follow the petals.** Marigold petals on the road drift towards the next step of the story.
+- **Dungeons with their own ideas,** halls cut into the rock: light and mirrors, a snow globe you turn over, a book that edits you while you walk, the inside of a whale.
 - **Rites** open the world: a candle that shows hidden bridges, coins for the ferry, moths, a bell, and later the dead side of every place.
 - **People:** twelve mourners to win over, each in their own way (some of them by not fighting), and 28 orders to fill. Each one lends you their Ultimate.
 - **Merchants:** Pell's cart, Mim, a chest who keeps the shop in their mouth, Hob's forge, Thrice's glass and others.
