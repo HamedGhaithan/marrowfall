@@ -6,6 +6,11 @@ A 3D top-down action roguelike. A god died in mid-air and hasn't finished fallin
 
 **To play:** open https://hamedghaithan.github.io/marrowfall/ on a computer, phone or tablet. No account is needed.
 
+Two ways to play:
+
+- **Campaign: The Last Undertaker.** A story with a beginning and three endings. Edda Barrow buries things for a living, and nobody ever buried the god.
+- **Climb.** The roguelike: three arenas and a final boss, different every time.
+
 ## Controls
 
 | Action | Keyboard and mouse | Gamepad |
@@ -23,6 +28,8 @@ A 3D top-down action roguelike. A god died in mid-air and hasn't finished fallin
 | Switch weapon | F or Tab | LB |
 | Use, buy, open | E, when something is in reach | B |
 | Drink a flask | C | D-pad up |
+| Ledger: orders, map, keepsakes, pages (campaign) | B or I | D-pad down |
+| Step across to the dead side (campaign, once you can) | Z | B, where a bridge is missing |
 | Pause | Esc | Start |
 
 On a phone or tablet the controls appear on the screen, upright or sideways:
@@ -36,6 +43,20 @@ On a phone or tablet the controls appear on the screen, upright or sideways:
 | Hero skill, ultimate | Fire when you let go, so you can drag to aim them first |
 | Deflect, Weapon Art, dash, heal, switch weapon, pause | Their own buttons |
 | Use, buy, open | Tap the panel that appears |
+
+## The campaign
+
+Edda is the last undertaker of Barrow & Daughters. An order arrives for one (1) god, deceased. She jumps after it, with a spade and a spark called Mote, to bury it properly.
+
+- **One connected body to explore:** 24 places and 236 rooms, with lamps to rest at and travel between, locked ways, shortcuts and places you can only reach later.
+- **Dungeons with their own ideas:** light and mirrors, a snow globe you turn over, a book that edits you while you walk, the inside of a whale.
+- **Rites** open the world: a candle that shows hidden bridges, coins for the ferry, moths, a bell, and later the dead side of every place.
+- **People:** twelve mourners to win over, each in their own way (some of them by not fighting), and 28 orders to fill. Each one lends you their Ultimate.
+- **Merchants:** Pell's cart, Mim, a chest who keeps the shop in their mouth, Hob's forge, Thrice's glass and others.
+- **Ten weapons of its own,** from the family spade to a coffin on a chain, a clock hand, a parasol, a pack of cards and an entire Tuesday.
+- **Duels, bosses and stranger things,** new ones and old ones with new reasons.
+- **Three endings,** 25 pages of lore, seven Tuesdays, and secrets behind the obvious ones.
+- It saves by itself. The weight setting (Light, Fair, Heavy) can be changed at any time. Finishing it brings Edda and her weapons into the Climb.
 
 ## A climb
 
