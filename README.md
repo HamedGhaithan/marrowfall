@@ -53,6 +53,9 @@ Edda is the last undertaker of Barrow & Daughters. An order arrives for one (1) 
 
 - **One country, and it is him.** The King lies on his back, and ten lands lie on the King: forest, desert, ice, sea, fire, storm, honey, dream, a town that will not stop its wake, and the crown. They join up. You walk from one into the next, through gates and over bridges, with no loading in between and a real horizon ahead.
 - **Nothing is sealed.** Creatures live in the open: asleep, on patrol, or in camps by the road. Fight them, slip past them or outrun them. Only a boss closes a ring round you.
+- **Small ones in the grass.** Little bands roam beside the roads. They are quick to beat and worth more experience than their size.
+- **Health comes back** on its own once a fight is over.
+- **Sit down.** A bench saves your place, fills your flasks and heals you. If you fall, you get up at the last one you sat on.
 - **Leave the road.** There are fifty people nobody buried, twenty seats with a view, ten very large things with names, springs, buried treasure and ten small caves. A painted map fills in as you walk.
 - **Ride your coffin.** Hold dash while you walk, and it carries you over the hills at twice the speed.
 - **Follow the petals.** Marigold petals on the road drift towards the next step of the story.
