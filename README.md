@@ -22,6 +22,7 @@ Two ways to play:
 | Light attack | Left click or J | X |
 | Heavy attack (hold to charge) | Right click or K | Y |
 | Dash | Space or Shift | A |
+| Team move (Two Hearts only) | Z or H | Press the left stick |
 | Deflect | E, V or middle click | LT |
 | Weapon Art | X or G | Right stick click |
 | Skill tree | T | Back |
@@ -84,6 +85,8 @@ Three arenas out of fourteen, then one of four final chambers. After each boss y
 - **Sixteen heroes, eighteen weapons, seventy-six enemies, eighteen bosses, 116 relics and 21 fusions.**
 
 Other ways to play open up under Trials: the **Daily Climb** (the same road for everyone until midnight), **The Whole King** (eight arenas, from the soles of his boots to the crown), **The Procession** (every boss in a row) and the **Endless Tide**.
+
+**Two Hearts** is there from the start: a test floor for two. The game plays your partner for now; there is no online play yet. The islands are much wider and up to 16 enemies come at once (10 on phones). Two seals must break at the same moment, nests keep sending more until they are gone, and one of you stands on a plate while the other pulls the lever beyond the gate. The team button (Z or H, press the left stick, **Together** on a phone) does whatever the moment allows: a shared duet, a joint execution, a throw, or both ultimates as one. Stand beside a fallen partner to help them up.
 
 ## Between climbs
 
