@@ -95,7 +95,10 @@ Other ways to play open up under Trials: the **Daily Climb** (the same road for 
 - **Contracts.** Three small jobs a day and a bigger one each week. They come from the date alone, so they work with no connection, and the campaign counts too.
 - **Deeds.** 63 things to do once, for Echoes and things to wear.
 - **Mastery.** Every climb teaches its hero something, win or lose, up to level ten.
-- **The wardrobe.** 22 hats, 14 colours, 10 weapon finishes and 10 kinds of footsteps. Looks only: none of it makes you stronger. Some cost Echoes, which come from playing, and the rest are earned.
+- **The wardrobe.** Looks only: none of it makes you stronger. Some of it costs Echoes, which come from playing, some is earned, and 22 colours are free from the start.
+  - **Colours, part by part.** Every hero has six to nine parts (coat, lining, scarf, metal, hair, eyes and so on), and each takes its own ink. There are 34 inks: plain colours, metals, ones that glow, and silks that turn from one colour to another. 14 ready-made sets colour everything at once, and "Surprise me" picks for you. Hats take ink too.
+  - **A set for each hero.** 17 sets, one for each hero, with something for the head, the back and the body, and colours that come with the whole set. Wings beat and cloaks swing.
+  - 22 hats that fit every head, 10 weapon finishes and 10 kinds of footsteps.
 
 ## Worth knowing
 
