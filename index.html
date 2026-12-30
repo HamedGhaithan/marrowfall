@@ -2,31 +2,41 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<link rel="icon" href="icon-192.png">
-<link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
-<link rel="manifest" href="manifest.webmanifest">
+<title>Marrowfall has moved</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0c0716">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Marrowfall">
-<meta name="format-detection" content="telephone=no">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<title>Marrowfall</title>
-<meta name="description" content="A 3D action game you play in the browser: a story campaign about burying a king, and a roguelike about climbing him before he lands.">
+<meta name="description" content="Marrowfall has a new address: marrowfall.github.io">
+<link rel="canonical" href="https://marrowfall.github.io/">
+<link rel="icon" href="icon-192.png">
 <meta property="og:title" content="Marrowfall">
 <meta property="og:description" content="A 3D action game you play in the browser, on a computer or a phone: a story campaign about burying a king, and a roguelike about climbing him before he lands.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://hamedghaithan.github.io/marrowfall/">
-<meta property="og:image" content="https://hamedghaithan.github.io/marrowfall/cover.jpg">
+<meta property="og:url" content="https://marrowfall.github.io/">
+<meta property="og:image" content="https://marrowfall.github.io/cover.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="claude:search" content="Marrowfall is a 3D top-down action roguelike played in the browser, on a computer or on a phone with touch controls. Pick a hero and a weapon, chain light and heavy attacks into combos, deflect blows, and climb three procedurally generated arenas to one of four final bosses on the body of a falling king. It has a skill tree, weapon grafts, paired-weapon combos, elemental reactions, relics and unlocks, in a bold ink-outlined toon style with music. Similar genre: hack-and-slash dungeon crawler.">
-  <script type="module" crossorigin src="./game.js"></script>
-  <link rel="stylesheet" crossorigin href="./style.css">
+<style>
+html,body{height:100%;margin:0;background:#0c0716;color:#f4ead8;font:500 18px/1.6 system-ui,"Segoe UI",sans-serif}
+body{display:grid;place-items:center;text-align:center}main{padding:24px;max-width:34em}
+h1{font-size:2.6em;line-height:1.1;margin:0 0 .4em}h1 span{color:#ff7d3c}p{margin:.4em 0}
+a{display:inline-block;margin-top:1.2em;padding:.7em 1.6em;border-radius:1em;background:#ff7d3c;color:#0c0716;font-weight:800;text-decoration:none}
+</style>
 </head>
 <body>
-<canvas id="gl"></canvas>
-<div id="ui"></div>
-<button id="turn" type="button"><svg viewBox="0 0 120 120" aria-hidden="true"><rect x="38" y="14" width="44" height="78" rx="8"/><path d="M52 24h16"/><path class="a" d="M22 70a46 46 0 0 0 30 38M52 108l-13 1M52 108l-5-12"/></svg><b class="p">Turn your phone sideways</b><b class="d">Make the window wider</b><span class="p l">or tap here and it turns by itself</span><span class="p n">If nothing happens, switch off the rotation lock</span></button>
+<main>
+<h1>Marrow<span>fall</span></h1>
+<p>The game has a new address. Taking you there, with your progress.</p>
+<p lang="ar" dir="rtl">انتقلت اللعبة إلى عنوان جديد. ننقلك إليه الآن مع تقدّمك.</p>
+<a id="go" href="https://marrowfall.github.io/">marrowfall.github.io</a>
+</main>
+<script type="module">
+// The player's progress lives in this browser, under this address. It goes along behind the # of the link, which is never sent to any server; the game at the new address takes it in (src/core/moved.js).
+const TO = 'https://marrowfall.github.io/', get = k => { try { return localStorage.getItem(k); } catch { return null; } }, link = document.getElementById('go');
+const q = new URLSearchParams(location.search), l = get('marrowfall.lang'); if (l && !q.has('lang')) q.set('lang', l); const s = q.toString(); let to = TO + (s ? '?' + s : '');
+const save = get('marrowfall.v1');
+if (save) try {
+  const raw = new TextEncoder().encode(save), z = window.CompressionStream ? new Uint8Array(await new Response(new Blob([raw]).stream().pipeThrough(new CompressionStream('gzip'))).arrayBuffer()) : raw;
+  let t = ''; for (let i = 0; i < z.length; i += 8192) t += String.fromCharCode(...z.subarray(i, i + 8192)); to += '#save=' + encodeURIComponent((window.CompressionStream ? 'MF1:' : 'MF0:') + btoa(t));
+} catch { /* the game still opens, without it */ }
+link.href = to; location.replace(to);
+</script>
 </body>
 </html>
